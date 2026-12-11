@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.61%",
     "time": 217,
-    "timeDay": 108,
-    "timeWeek": 154,
-    "timeMonth": 145,
-    "timeYear": 227,
+    "timeDay": 150,
+    "timeWeek": 150,
+    "timeMonth": 146,
+    "timeYear": 226,
     "dailyMinutesDown": {
       "2026-03-30": 24,
       "2026-04-01": 17,
@@ -32,15 +32,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.openpage.fun.ico",
     "slug": "minter",
     "status": "down",
-    "uptime": "85.24%",
-    "uptimeDay": "99.99%",
+    "uptime": "85.15%",
+    "uptimeDay": "51.68%",
     "uptimeWeek": "61.31%",
-    "uptimeMonth": "56.09%",
-    "uptimeYear": "81.52%",
+    "uptimeMonth": "54.50%",
+    "uptimeYear": "81.39%",
     "time": 461,
-    "timeDay": 105,
+    "timeDay": 0,
     "timeWeek": 150,
-    "timeMonth": 141,
+    "timeMonth": 143,
     "timeYear": 564,
     "dailyMinutesDown": {
       "2026-03-30": 80,
@@ -154,7 +154,7 @@
       "2026-12-02": 351,
       "2026-12-08": 1240,
       "2026-12-07": 29,
-      "2026-12-11": 0
+      "2026-12-11": 696
     }
   },
   {
@@ -169,9 +169,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.84%",
     "time": 264,
-    "timeDay": 102,
-    "timeWeek": 129,
-    "timeMonth": 124,
+    "timeDay": 177,
+    "timeWeek": 136,
+    "timeMonth": 128,
     "timeYear": 314,
     "dailyMinutesDown": {
       "2026-03-30": 26,
