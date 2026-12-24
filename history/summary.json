@@ -13,7 +13,7 @@
     "time": 216,
     "timeDay": 104,
     "timeWeek": 193,
-    "timeMonth": 165,
+    "timeMonth": 164,
     "timeYear": 226,
     "dailyMinutesDown": {
       "2026-03-30": 24,
@@ -31,11 +31,11 @@
     "url": "https://api.openpage.fun/v1/health/blockchain",
     "icon": "https://icons.duckduckgo.com/ip3/api.openpage.fun.ico",
     "slug": "minter",
-    "status": "up",
+    "status": "down",
     "uptime": "83.91%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "69.99%",
-    "uptimeMonth": "55.81%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "72.88%",
+    "uptimeMonth": "56.15%",
     "uptimeYear": "79.27%",
     "time": 457,
     "timeDay": 77,
@@ -162,7 +162,8 @@
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
-      "2026-12-11": 1345
+      "2026-12-11": 1345,
+      "2026-12-24": 0
     }
   },
   {
@@ -179,7 +180,7 @@
     "time": 261,
     "timeDay": 50,
     "timeWeek": 151,
-    "timeMonth": 133,
+    "timeMonth": 135,
     "timeYear": 317,
     "dailyMinutesDown": {
       "2026-03-30": 26,
